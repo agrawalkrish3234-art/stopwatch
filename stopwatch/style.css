@@ -1,0 +1,57 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    position: relative
+    ;
+    display: flex;
+    justify-content: center
+    ;
+    align-items: center;
+    height: 100vh;
+    flex-direction:column ;
+    
+}
+.stopwatch{
+    position: relative;
+    
+    
+}
+.timestop{
+    background-color: rgba(0, 0, 0, 0.719);
+    color: white
+    ;
+    flex-direction: columns;
+    height: 100px;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 40px;
+}
+.btn{
+    margin: 10px;
+    display: flex;
+    height: 35px;
+    width: 60px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    cursor:pointer
+
+}
+#resert{
+    background-color: red;
+    color: white;
+}
+#start{
+    background-color: green;
+    color: white;
+}
+#stop{
+    background-color: yellow;
+     color: black;
+
+}
